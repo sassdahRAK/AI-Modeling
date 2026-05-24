@@ -1,12 +1,12 @@
 > # File structure
-AI-Modeling
-├── Basic API
-│   └── save_keys.py
-├── Fast API
-│   ├── __pycache__
-│   │   └── fast_api_endpoints.cpython-314.pyc
-│   └── fast_api_endpoints.py
-└── README.md
+AI-Modeling <br>
+├── Basic API <br>  
+│   └── save_keys.py <br>
+├── Fast API <br>
+│   ├── __pycache__ <br>
+│   │   └── fast_api_endpoints.cpython-314.pyc <br>
+│   └── fast_api_endpoints.py <br>
+└── README.md <br>
 
 
 # Research Question
@@ -34,6 +34,10 @@ AI-Modeling
 ```go to file directory```  <br>
 ```python3 -m uvicorn fast_api_endpoin:app --reload```  <br>
 
+# Configureation file for machine learning pipline
+>-> Why yaml not json? <br>
+```1. easier 2. support cross platform 3. for python lover``` <br>
+
 # Referrence
 >-> How to write file structure in .md: 
 > https://www.google.com/search?q=how+to+write+file+structure+in+md&rlz=1C5CHFA_enKH1081KH1081&oq=how+to+write+file+structure+in+md&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRigATIHCAQQIRigATIHCAUQIRiPAjIHCAYQIRiPAtIBCDkwNzZqMGo3qAIIsAIB8QW2tYW1YfPtQQ&sourceid=chrome&ie=UTF-8
@@ -48,4 +52,6 @@ AI-Modeling
 >-> 
 
 >-> 
+
+# AirLLM
 

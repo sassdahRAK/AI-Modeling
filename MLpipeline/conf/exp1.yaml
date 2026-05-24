@@ -1,0 +1,12 @@
+data:
+  train: path/to/train.csv
+  test: path/to/train.csv
+
+
+model:
+  model_name: xlm-remberta
+  learning_rate: 0.0001 #1e-4
+  batch_size: 16
+  epochs: 10
+
+output_dir: where you want to store the output

@@ -1,0 +1,32 @@
+product_code,category,name,price,stock,status
+ELC-TV-2023,Electronics,Smart TV 55 inch,599.99,45,active
+ELC-LP-1045,Electronics,Gaming Laptop,1299.99,23,active
+ELC-PH-3891,Electronics,Smartphone Pro,899.99,67,active
+ELC-TB-2156,Electronics,Tablet 10 inch,349.99,89,active
+ELC-CM-9087,Electronics,Digital Camera,499.99,34,active
+ELC-HD-4523,Electronics,Headphones Wireless,149.99,120,active
+ELC-SP-7734,Electronics,Smart Speaker,79.99,200,active
+ELC-MN-8821,Electronics,Monitor 27 inch,299.99,56,active
+CLO-SM-RED-001,Clothing,Small Red T-Shirt,19.99,120,active
+CLO-ML-BLU-002,Clothing,Medium Blue Jeans,49.99,89,active
+CLO-SL-GRN-003,Clothing,Small Green Dress,39.99,45,active
+CLO-MM-BLK-004,Clothing,Medium Black Jacket,79.99,67,active
+CLO-SM-WHT-005,Clothing,Small White Shirt,24.99,134,active
+CLO-ML-YLW-006,Clothing,Medium Yellow Skirt,34.99,78,active
+CLO-SL-PNK-007,Clothing,Small Pink Sweater,44.99,92,active
+CLO-MM-GRY-008,Clothing,Medium Grey Pants,54.99,56,active
+BOK-F-1234567890,Books,Fiction: The Great Novel,14.99,200,active
+BOK-N-9876543210,Books,Non-Fiction: History Book,24.99,150,active
+BOK-S-1111222233,Books,Science: Physics Guide,34.99,88,active
+BOK-F-5555666677,Books,Fiction: Mystery Story,19.99,175,active
+BOK-N-9999888877,Books,Non-Fiction: Biography,29.99,120,active
+BOK-S-4444333322,Books,Science: Chemistry Lab,39.99,65,active
+FOD-D-23AB45,Food,Dairy: Milk 1L,3.99,500,active
+FOD-F-12CD67,Food,Fresh Fruit: Apples,4.99,300,active
+FOD-V-89EF01,Food,Vegetables: Carrots,2.99,400,active
+FOD-C-45GH23,Food,Canned: Tomatoes,5.99,250,active
+FOD-D-67IJ89,Food,Dairy: Cheese Block,8.99,180,active
+FOD-F-34KL56,Food,Fresh Fruit: Bananas,3.49,350,active
+INVALID-123,Invalid,Invalid Product,0.00,0,inactive
+ELC-XX-ABCD,Invalid,Bad Electronics Code,0.00,0,inactive
+CLO-XX-RED-001,Invalid,Bad Clothing Code,0.00,0,inactive
